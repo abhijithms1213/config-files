@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b9d8fdfbbbbe0a27",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Zettelkasten_Vault/02 Permanent Notes/bluetooth connect in arch.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "bluetooth connect in arch"
-            }
-          },
-          {
             "id": "326075a969fc69ae",
             "type": "leaf",
             "pinned": true,
@@ -38,7 +24,77 @@
             }
           },
           {
-            "id": "b1b550d78e72b678",
+            "id": "40e3c4aa54e8aa35",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "my_ideas/commition - lyf.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "commition - lyf"
+            }
+          },
+          {
+            "id": "7c3fb3e98889d79b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce/phase 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1"
+            }
+          },
+          {
+            "id": "fcd95fa1a01dd8e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce/phase 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1"
+            }
+          },
+          {
+            "id": "9c23c9c290fd70d2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/chat ui modified in future.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "chat ui modified in future"
+            }
+          },
+          {
+            "id": "3037281371199078",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/phase 1 full flow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1 full flow"
+            }
+          },
+          {
+            "id": "dbcb157a5a31cb01",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -52,7 +108,7 @@
             }
           },
           {
-            "id": "cb8abd3023abb7f3",
+            "id": "da7e58be5bf618e7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -66,7 +122,49 @@
             }
           },
           {
-            "id": "9698a7f0a89a68b9",
+            "id": "471e99a2d6431650",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce/phase 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1"
+            }
+          },
+          {
+            "id": "d8f39f7fe29ddb52",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/phase 1 user-seller flow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1 user-seller flow"
+            }
+          },
+          {
+            "id": "f59078c52f133a69",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/phase 1 full flow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1 full flow"
+            }
+          },
+          {
+            "id": "6dae73bc427b0fb2",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -80,77 +178,91 @@
             }
           },
           {
-            "id": "64f1333bfc71d6ad",
+            "id": "d57c7cacea71bc04",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ecommerce/phase 1.md",
+                "file": "ecommerce - p-notes/normal shops but different with grocery , how to manage ,non branded products.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "phase 1"
+              "title": "normal shops but different with grocery , how to manage ,non branded products"
             }
           },
           {
-            "id": "9046db76903205e6",
+            "id": "2e290a2362409986",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ecommerce/phase 1.md",
+                "file": "ecommerce - p-notes/non managable shops like grocery,how to manage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "phase 1"
+              "title": "non managable shops like grocery,how to manage"
             }
           },
           {
-            "id": "fa75bea215d0cdef",
+            "id": "c66585be52681149",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ecommerce/phase 1.md",
+                "file": "ecommerce - p-notes/normal shops but different with grocery , how to manage ,non branded products.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "phase 1"
+              "title": "normal shops but different with grocery , how to manage ,non branded products"
             }
           },
           {
-            "id": "c18f9336e07026d2",
+            "id": "70e71daa64ce13c5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ecommerce - p-notes/Untitled.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled"
-            }
-          },
-          {
-            "id": "c2c8c431bb664424",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ecommerce - p-notes/Untitled 1.md",
+                "file": "ecommerce - qns/products add in shops.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "products add in shops"
+            }
+          },
+          {
+            "id": "f1375abf2edbd7b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/non managable shops like grocery,how to manage.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "non managable shops like grocery,how to manage"
+            }
+          },
+          {
+            "id": "02f690c559472dd6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ecommerce - p-notes/phase 1 full flow.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "phase 1 full flow"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -182,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#our_company",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -224,7 +336,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ecommerce - p-notes/Untitled.md",
+                "file": "ecommerce/phase 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -234,7 +346,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Untitled"
+              "title": "Backlinks for phase 1"
             }
           },
           {
@@ -318,43 +430,44 @@
       "zk-prefixer:Create new unique note": false
     }
   },
-  "active": "c18f9336e07026d2",
+  "active": "fcd95fa1a01dd8e5",
   "lastOpenFiles": [
+    "ecommerce/start - ecommerce our company.md",
+    "ecommerce - p-notes/full flow.md",
     "ecommerce - p-notes/phase 1 user-seller flow.md",
-    "ecommerce - p-notes/Untitled 1.md",
-    "ecommerce - p-notes/Untitled.md",
+    "ecommerce - p-notes/Pasted image 20260522145841.png",
+    "ecommerce/phase 1.md",
+    "ecommerce - p-notes/chat ui modified in future.md",
+    "ecommerce/Pasted image 20260522123645.png",
+    "ecommerce/phase 2.md",
     "ecommerce/phase 4.md",
+    "ecommerce/phase 3.md",
+    "myn_to_ask.md",
+    "my_ideas/job-finding-but different app.md",
+    "my_ideas/commition - lyf.md",
+    "utils/utils.md",
+    "ecommerce - p-notes/Untitled.md",
+    "utils",
+    "arch linux tools/bluetooth.md",
+    "arch linux tools",
+    "ecommerce - p-notes/phase 1 full flow.md",
+    "ecommerce - p-notes/phase 1 marketing.md",
+    "ecommerce - p-notes/non managable shops like grocery,how to manage.md",
+    "ecommerce - qns/products add in shops.md",
+    "my_ideas",
+    "ecommerce - p-notes/normal shops but different with grocery , how to manage ,non branded products.md",
+    "ecommerce/Untitled.md",
+    "ecommerce - p-notes/Untitled 1.md",
     "ecommerce - ideas/meen vandi track and add today's meen.md",
     "templates/ecommerce-template.md",
-    "ecommerce/start - ecommerce our company.md",
-    "ecommerce/phase 2.md",
-    "ecommerce/phase 3.md",
-    "ecommerce/phase 1.md",
     "ecommerce - qns/gpt_approach_add_product.md",
-    "ecommerce - qns/products add in shops.md",
     "ecommerce - p-notes/test our.md",
     "templates",
     "ecommerce - p-notes",
     "ecommerce - qns",
-    "Zettelkasten_Vault/02 Permanent Notes/nw ICMP protocol.md",
     "ecommerce - ideas",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled 5.md",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled 4.md",
     "ecommerce",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled 3.md",
-    "Zettelkasten_Vault/02 Permanent Notes/uuid why using.md",
-    "Zettelkasten_Vault/02 Permanent Notes/fstab file using.md",
-    "Zettelkasten_Vault/02 Permanent Notes/err ssh keygeneration error already exist key but that device changed credentials.md",
-    "Zettelkasten_Vault/00 Inbox/devOps.md",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled 2.md",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled 1.md",
-    "Zettelkasten_Vault/02 Permanent Notes/Untitled.md",
-    "Zettelkasten_Vault/02 Permanent Notes/ttr unimatrix matrix effect alter of cmatrix.md",
-    "Zettelkasten_Vault/00 Inbox/message paste.md",
     "Zettelkasten_Vault/02 Permanent Notes/links",
-    "tree like directory",
-    "Zettelkasten_Vault/01 Literature Notes/her",
-    "dev",
-    "Zettelkasten_Vault/02 Permanent Notes/myn/commented"
+    "tree like directory"
   ]
 }

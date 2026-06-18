@@ -1,5 +1,13 @@
 **tags:** #our_company
-## Explanatio**n**
----
-## References
-- [[]]
+## App flow
+
+## Phase Plan flow
+
+## Marketing Plan
+
+## **Questions**
+-   
+## **Some Random Thoughts**
+- 
+## **Ideas I get**
+- 

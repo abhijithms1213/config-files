@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "position": "left",
+    "position": "right",
     "output": ["!eDP-1", "*"],
     "width": 34,
     "margin-top": 3,

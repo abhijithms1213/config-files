@@ -8,7 +8,7 @@ export EDITOR=nvim
 [[ $- != *i* ]] && return
 #export GDK_DPI_SCALE=1.5
 if [ -z "$DISPLAY" ] && [ "$XDG_VTNR" = 1 ]; then
-  exec start-hyprland
+  exec start-hyprland -c ~/lua_hypr.lua
 fi
 
 # fish

@@ -267,12 +267,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "__continuation/git/git.md",
+                "file": "ecommerce - p-notes/full flow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "git"
+              "title": "full flow"
             }
           }
         ],
@@ -350,7 +350,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "__continuation/git/git.md",
+                "file": "ecommerce - p-notes/full flow.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -360,7 +360,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for git"
+              "title": "Backlinks for full flow"
             }
           },
           {
@@ -446,8 +446,9 @@
   },
   "active": "6d33d859d7d1d3aa",
   "lastOpenFiles": [
-    "__continuation/flutter/Flutter.md",
+    "ecommerce - p-notes/chat ui modified in future.md",
     "__continuation/git/git.md",
+    "__continuation/flutter/Flutter.md",
     "ecommerce - p-notes/Untitled.md",
     "__continuation/git",
     "arch linux tools/bluetooth.md",
@@ -478,7 +479,6 @@
     "__continuation/flutter",
     "__continuation",
     "ecommerce - p-notes/phase 1 user-seller flow.md",
-    "ecommerce - p-notes/chat ui modified in future.md",
     "utils",
     "arch linux tools",
     "my_ideas",
